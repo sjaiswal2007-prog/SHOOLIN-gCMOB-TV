@@ -13,7 +13,7 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
     <application
-        android:label="SHOOLIN gCMOB TV"
+        android:label="Shoolin Cam Viewer"
         android:allowBackup="false"
         android:theme="@android:style/Theme.Material.NoActionBar">
 
